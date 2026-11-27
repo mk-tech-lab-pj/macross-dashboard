@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
   "collected_at": "2026-11-27T10:24:10",
-=======
-  "collected_at": "2026-11-13T10:30:00",
->>>>>>> cf253a6f51b5c4303a56f1b525d88c77c55234b2
   "items": [
     {
       "title": "「Anime Otapia 2026」にMay'nが出演決定",
@@ -1304,7 +1300,6 @@
       "date_start": "2026-10-29",
       "date_end": "2026-10-29",
       "category": "goods"
-<<<<<<< HEAD
     },
     {
       "title": "河森正治×Hondaカーデザイナー 企画展「夢をカタチに」（鈴鹿サーキット Honda RACING Gallery）",
@@ -1357,8 +1352,6 @@
       "date_start": "2026-11-20",
       "date_end": "2026-11-20",
       "category": "goods"
-=======
->>>>>>> cf253a6f51b5c4303a56f1b525d88c77c55234b2
     }
   ]
 }
