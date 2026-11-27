@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
+  "collected_at": "2026-11-27T10:24:10",
+=======
   "collected_at": "2026-11-13T10:30:00",
+>>>>>>> cf253a6f51b5c4303a56f1b525d88c77c55234b2
   "items": [
     {
       "title": "「Anime Otapia 2026」にMay'nが出演決定",
@@ -1300,6 +1304,61 @@
       "date_start": "2026-10-29",
       "date_end": "2026-10-29",
       "category": "goods"
+<<<<<<< HEAD
+    },
+    {
+      "title": "河森正治×Hondaカーデザイナー 企画展「夢をカタチに」（鈴鹿サーキット Honda RACING Gallery）",
+      "summary": "鈴鹿サーキット内のHonda RACING Gallery B1F企画展示エリアで、河森正治とHondaの現役カーデザイナーがカーデザインの仕事について語り合う企画展が開催中。対談は動画と展示で紹介され、CIVIC TYPE R-GTのショーカーも展示されている。会期は2026年10月9日〜12月7日。",
+      "url": "https://global.honda/jp/racinggallery",
+      "source": "Honda公式",
+      "date": "2026-10-09",
+      "date_start": "2026-10-09",
+      "date_end": "2026-10-09",
+      "person": "kawamori"
+    },
+    {
+      "title": "『サイバーフォーミュラ』35周年フェスティバル -栄光のウイナーズ- に河森正治が出演",
+      "summary": "『新世紀GPXサイバーフォーミュラ』シリーズ35周年記念イベントが2027年1月9日（土）に三郷市文化会館で昼・夜2部制で開催される。マシンデザインを担当する河森正治が福田己津央監督らとともにスタッフとして出演し、キャストトークや主題歌アーティストのライブも行われる。",
+      "url": "https://www.animatetimes.com/news/details.php?id=1785897522",
+      "source": "アニメイトタイムズ",
+      "date": "2027-01-09",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "person": "kawamori"
+    },
+    {
+      "title": "「ロード・オブ・ザ・オシャレマクロス」神戸会場 開催決定（神戸マルイ）",
+      "summary": "札幌会場に続き、「オシャレマクロス」15周年記念イベントの神戸会場が2027年1月15日〜24日に神戸マルイ4階カレンダリウムで開催されることが決まった。ビジュアルは江端里沙による新規描きおろしで、神戸の後は博多・新宿への巡回も予定されている。",
+      "url": "https://macross.jp/contents/1115093#update-20261126",
+      "related_url": "https://macross.jp/contents/1115093",
+      "source": "MACROSS OFFICIAL SITE",
+      "date": "2027-01-24",
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-24",
+      "category": "events",
+      "is_update": true
+    },
+    {
+      "title": "【マクロスΔ】10周年記念イベント「MACROSS Δ 10th Anniversary GRAND CELEBRATION」開催決定",
+      "summary": "TVアニメ『マクロスΔ』10周年記念イベントが2027年1月17日にShibuya LOVEZ（東京）で開催される。内田雄馬、鈴木みのり、瀬戸麻沙美、ワルキューレのメンバー、KENNが出演し、チケットは全席指定9,000円。ファンクラブ先行・公式HP先行（11/26締切）の抽選受付と公式グッズの事前予約が行われた。",
+      "url": "https://macross.jp/contents/1123216",
+      "source": "MACROSS OFFICIAL SITE",
+      "date": "2027-01-17",
+      "date_start": "2027-01-17",
+      "date_end": "2027-01-17",
+      "category": "events"
+    },
+    {
+      "title": "「ロード・オブ・ザ・オシャレマクロス」札幌会場 会場限定マクロス御朱印",
+      "summary": "札幌・サッポロファクトリーで開催された「ロード・オブ・ザ・オシャレマクロス」で、会場限定のマクロス御朱印（550円・税込、1人2点まで）が11月20日から販売された。この御朱印は今後の巡回会場や他イベントでの販売予定はないとされている。",
+      "url": "https://macross.jp/contents/1129003",
+      "source": "MACROSS OFFICIAL SITE",
+      "date": "2026-11-20",
+      "date_start": "2026-11-20",
+      "date_end": "2026-11-20",
+      "category": "goods"
+=======
+>>>>>>> cf253a6f51b5c4303a56f1b525d88c77c55234b2
     }
   ]
 }
